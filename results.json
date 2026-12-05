@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05 05:49",
+  "generated_at": "2026-12-06 05:44",
   "benchmark": {
-    "r1m": -2.92,
-    "r3m": -8.32,
-    "as_of": "2026-12-03"
+    "r1m": -4.62,
+    "r3m": -12.0,
+    "as_of": "2026-12-04"
   },
   "benchmark_missing": false,
   "universe_size": 285,
@@ -29,7 +29,7 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "excess": 17.42,
+      "excess": 19.12,
       "rank": 1
     },
     {
@@ -46,7 +46,7 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "excess": 7.08,
+      "excess": 8.78,
       "rank": 2
     },
     {
@@ -63,7 +63,7 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "excess": 2.92,
+      "excess": 4.62,
       "rank": 3
     },
     {
@@ -80,7 +80,7 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "excess": 2.92,
+      "excess": 4.62,
       "rank": 4
     },
     {
@@ -97,7 +97,7 @@
       "category": "科技類",
       "group": "國內股票",
       "pick": true,
-      "excess": 2.78,
+      "excess": 4.48,
       "rank": 5
     },
     {
@@ -114,7 +114,7 @@
       "category": "科技類",
       "group": "國內股票",
       "pick": true,
-      "excess": 2.77,
+      "excess": 4.47,
       "rank": 6
     },
     {
@@ -131,7 +131,7 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "excess": 1.88,
+      "excess": 3.58,
       "rank": 7
     },
     {
@@ -148,7 +148,7 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "excess": 1.8,
+      "excess": 3.5,
       "rank": 8
     },
     {
@@ -165,7 +165,7 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "excess": 1.79,
+      "excess": 3.49,
       "rank": 9
     },
     {
@@ -182,7 +182,7 @@
       "category": "主動式ETF",
       "group": "國內股票",
       "pick": true,
-      "excess": 1.76,
+      "excess": 3.46,
       "rank": 10
     },
     {
@@ -199,7 +199,7 @@
       "category": "平衡王",
       "group": "平衡型",
       "pick": true,
-      "excess": 0.27,
+      "excess": 1.97,
       "rank": 11
     },
     {
@@ -216,8 +216,382 @@
       "category": "平衡王",
       "group": "平衡型",
       "pick": true,
-      "excess": 0.25,
+      "excess": 1.95,
       "rank": 12
+    },
+    {
+      "code": "ACDF37",
+      "name": "台中銀大發基金TISA累積型(台幣)(本基金之配息來源可能為本金)",
+      "company": "台中銀投信",
+      "nav_date": "12/04",
+      "r1m": -3.33,
+      "r3m": -17.8,
+      "r6m": -21.1,
+      "r1y": 59.71,
+      "r3y": null,
+      "r5y": null,
+      "category": "一般股票",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 1.29,
+      "rank": 13
+    },
+    {
+      "code": "ACCP1501",
+      "name": "瀚亞理財通基金B配息(台幣)(本基金配息來源可能為本金)",
+      "company": "瀚亞投信",
+      "nav_date": "12/04",
+      "r1m": -3.36,
+      "r3m": -6.47,
+      "r6m": -1.39,
+      "r1y": 31.34,
+      "r3y": 70.3,
+      "r5y": null,
+      "category": "國內平衡",
+      "group": "平衡型",
+      "pick": true,
+      "excess": 1.26,
+      "rank": 14
+    },
+    {
+      "code": "AC002501",
+      "name": "台中銀大發基金B月配型(台幣)(本基金之配息來源可能為本金)",
+      "company": "台中銀投信",
+      "nav_date": "12/04",
+      "r1m": -3.36,
+      "r3m": -17.99,
+      "r6m": -21.43,
+      "r1y": 58.36,
+      "r3y": null,
+      "r5y": null,
+      "category": "一般股票",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 1.26,
+      "rank": 15
+    },
+    {
+      "code": "AC0025",
+      "name": "台中銀大發基金A累積型(台幣)(本基金之配息來源可能為本金)",
+      "company": "台中銀投信",
+      "nav_date": "12/04",
+      "r1m": -3.39,
+      "r3m": -18.01,
+      "r6m": -21.45,
+      "r1y": 58.32,
+      "r3y": 157.05,
+      "r5y": 159.87,
+      "category": "一般股票",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 1.23,
+      "rank": 16
+    },
+    {
+      "code": "ACCP15",
+      "name": "瀚亞理財通基金A不配息(台幣)",
+      "company": "瀚亞投信",
+      "nav_date": "12/04",
+      "r1m": -3.42,
+      "r3m": -6.51,
+      "r6m": -1.42,
+      "r1y": 31.22,
+      "r3y": 70.13,
+      "r5y": 71.24,
+      "category": "國內平衡",
+      "group": "平衡型",
+      "pick": true,
+      "excess": 1.2,
+      "rank": 17
+    },
+    {
+      "code": "ACTS130",
+      "name": "台新台灣富貴基金-TISA類型",
+      "company": "台新投信",
+      "nav_date": "12/04",
+      "r1m": -3.42,
+      "r3m": -17.79,
+      "r6m": -20.24,
+      "r1y": null,
+      "r3y": null,
+      "r5y": null,
+      "category": "一般股票",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 1.2,
+      "rank": 18
+    },
+    {
+      "code": "AC0021",
+      "name": "台新台灣富貴基金",
+      "company": "台新投信",
+      "nav_date": "12/04",
+      "r1m": -3.47,
+      "r3m": -18.02,
+      "r6m": -20.64,
+      "r1y": 66.08,
+      "r3y": 162.08,
+      "r5y": 146.86,
+      "category": "一般股票",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 1.15,
+      "rank": 19
+    },
+    {
+      "code": "ACCI03",
+      "name": "匯豐安富基金",
+      "company": "匯豐投信",
+      "nav_date": "12/04",
+      "r1m": -3.69,
+      "r3m": -11.36,
+      "r6m": -9.84,
+      "r1y": 45.4,
+      "r3y": 120.78,
+      "r5y": 123.45,
+      "category": "國內平衡",
+      "group": "平衡型",
+      "pick": true,
+      "excess": 0.93,
+      "rank": 20
+    },
+    {
+      "code": "ACKH302",
+      "name": "野村臺灣增強50主動式ETF基金",
+      "company": "野村投信",
+      "nav_date": "12/04",
+      "r1m": -3.98,
+      "r3m": -14.06,
+      "r6m": -10.79,
+      "r1y": 58.18,
+      "r3y": null,
+      "r5y": null,
+      "category": "主動式ETF",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 0.64,
+      "rank": 21
+    },
+    {
+      "code": "ACKH305",
+      "name": "野村台灣高股息基金-TISA類型(台幣)(本基金之配息來源可能為本金且並無保證收益及配息)",
+      "company": "野村投信",
+      "nav_date": "12/04",
+      "r1m": -4.02,
+      "r3m": -11.92,
+      "r6m": -5.15,
+      "r1y": 51.49,
+      "r3y": null,
+      "r5y": null,
+      "category": "高股息",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 0.6,
+      "rank": 22
+    },
+    {
+      "code": "ACKH261",
+      "name": "野村台灣高股息基金-累積S類型(台幣)(本基金之配息來源可能為本金且並無保證收益及配息)",
+      "company": "野村投信",
+      "nav_date": "12/04",
+      "r1m": -4.06,
+      "r3m": -12.02,
+      "r6m": -5.35,
+      "r1y": 50.86,
+      "r3y": null,
+      "r5y": null,
+      "category": "高股息",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 0.56,
+      "rank": 23
+    },
+    {
+      "code": "ACKH29",
+      "name": "野村台灣高股息基金-累積型(台幣)(本基金之配息來源可能為本金且並無保證收益及配息)",
+      "company": "野村投信",
+      "nav_date": "12/04",
+      "r1m": -4.09,
+      "r3m": -12.16,
+      "r6m": -5.66,
+      "r1y": 50.04,
+      "r3y": 141.61,
+      "r5y": 210.97,
+      "category": "高股息",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 0.53,
+      "rank": 24
+    },
+    {
+      "code": "ACKH2901",
+      "name": "野村台灣高股息基金-月配型(台幣)(本基金之配息來源可能為本金且並無保證收益及配息)",
+      "company": "野村投信",
+      "nav_date": "12/04",
+      "r1m": -4.11,
+      "r3m": -12.17,
+      "r6m": -5.68,
+      "r1y": 49.97,
+      "r3y": null,
+      "r5y": null,
+      "category": "高股息",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 0.51,
+      "rank": 25
+    },
+    {
+      "code": "AC0005",
+      "name": "匯豐成功基金",
+      "company": "匯豐投信",
+      "nav_date": "12/04",
+      "r1m": -4.12,
+      "r3m": -3.24,
+      "r6m": 5.29,
+      "r1y": 27.25,
+      "r3y": 24.5,
+      "r5y": 17.7,
+      "category": "一般股票",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 0.5,
+      "rank": 26
+    },
+    {
+      "code": "ACJF87",
+      "name": "摩根平衡基金",
+      "company": "摩根投信",
+      "nav_date": "12/04",
+      "r1m": -4.15,
+      "r3m": -13.49,
+      "r6m": -10.35,
+      "r1y": 47.03,
+      "r3y": 125.84,
+      "r5y": 131.06,
+      "category": "平衡王",
+      "group": "平衡型",
+      "pick": true,
+      "excess": 0.47,
+      "rank": 27
+    },
+    {
+      "code": "ACJF150",
+      "name": "摩根台灣金磚基金-數位型",
+      "company": "摩根投信",
+      "nav_date": "12/04",
+      "r1m": -4.27,
+      "r3m": -18.17,
+      "r6m": -19.43,
+      "r1y": 70.92,
+      "r3y": 211.83,
+      "r5y": null,
+      "category": "一般股票",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 0.35,
+      "rank": 28
+    },
+    {
+      "code": "ACCY213",
+      "name": "國泰中小成長基金-B配息(台幣)(基金之配息來源可能為本金)",
+      "company": "國泰投信",
+      "nav_date": "12/04",
+      "r1m": -4.33,
+      "r3m": -16.8,
+      "r6m": null,
+      "r1y": null,
+      "r3y": null,
+      "r5y": null,
+      "category": "中小型",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 0.29,
+      "rank": 29
+    },
+    {
+      "code": "ACCY03",
+      "name": "國泰中小成長基金-A類型(台幣)",
+      "company": "國泰投信",
+      "nav_date": "12/04",
+      "r1m": -4.33,
+      "r3m": -16.97,
+      "r6m": -22.21,
+      "r1y": 47.71,
+      "r3y": 163.27,
+      "r5y": 177.17,
+      "category": "中小型",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 0.29,
+      "rank": 30
+    },
+    {
+      "code": "ACJF105",
+      "name": "摩根台灣金磚基金-累積型",
+      "company": "摩根投信",
+      "nav_date": "12/04",
+      "r1m": -4.36,
+      "r3m": -18.38,
+      "r6m": -19.84,
+      "r1y": 69.21,
+      "r3y": 202.71,
+      "r5y": 182.13,
+      "category": "一般股票",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 0.26,
+      "rank": 31
+    },
+    {
+      "code": "ACII86",
+      "name": "兆豐台灣金傳精選股息基金N後收型(台幣)(本基金並無保證收益及配息)",
+      "company": "兆豐投信",
+      "nav_date": "12/04",
+      "r1m": -4.47,
+      "r3m": -7.14,
+      "r6m": -5.72,
+      "r1y": 52.25,
+      "r3y": 79.32,
+      "r5y": 78.43,
+      "category": "一般股票",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 0.15,
+      "rank": 32
+    },
+    {
+      "code": "ACII85",
+      "name": "兆豐台灣金傳精選股息基金A累積型(台幣)(本基金並無保證收益及配息)",
+      "company": "兆豐投信",
+      "nav_date": "12/04",
+      "r1m": -4.47,
+      "r3m": -7.19,
+      "r6m": -5.78,
+      "r1y": 52.29,
+      "r3y": 79.22,
+      "r5y": 78.33,
+      "category": "一般股票",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 0.15,
+      "rank": 33
+    },
+    {
+      "code": "ACCA17",
+      "name": "群益奧斯卡基金",
+      "company": "群益投信",
+      "nav_date": "12/04",
+      "r1m": -4.56,
+      "r3m": -17.03,
+      "r6m": -14.89,
+      "r1y": 57.53,
+      "r3y": 118.83,
+      "r5y": 90.96,
+      "category": "一般股票",
+      "group": "國內股票",
+      "pick": true,
+      "excess": 0.06,
+      "rank": 34
     }
   ],
   "top_third": [
@@ -235,7 +609,7 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "excess": 17.42,
+      "excess": 19.12,
       "rank": 1,
       "beat_market": true
     },
@@ -253,7 +627,7 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "excess": 7.08,
+      "excess": 8.78,
       "rank": 2,
       "beat_market": true
     },
@@ -271,7 +645,7 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "excess": 2.92,
+      "excess": 4.62,
       "rank": 3,
       "beat_market": true
     },
@@ -289,7 +663,7 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "excess": 2.92,
+      "excess": 4.62,
       "rank": 4,
       "beat_market": true
     },
@@ -307,7 +681,9 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 0.5,
+      "rank": 26,
+      "beat_market": true
     },
     {
       "code": "ACCP1501",
@@ -323,7 +699,9 @@
       "category": "國內平衡",
       "group": "平衡型",
       "pick": true,
-      "beat_market": false
+      "excess": 1.26,
+      "rank": 14,
+      "beat_market": true
     },
     {
       "code": "ACCP15",
@@ -339,7 +717,9 @@
       "category": "國內平衡",
       "group": "平衡型",
       "pick": true,
-      "beat_market": false
+      "excess": 1.2,
+      "rank": 17,
+      "beat_market": true
     },
     {
       "code": "ACII86",
@@ -355,7 +735,9 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 0.15,
+      "rank": 32,
+      "beat_market": true
     },
     {
       "code": "ACII85",
@@ -371,7 +753,9 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 0.15,
+      "rank": 33,
+      "beat_market": true
     },
     {
       "code": "ACML1401",
@@ -387,7 +771,7 @@
       "category": "平衡王",
       "group": "平衡型",
       "pick": true,
-      "excess": 0.27,
+      "excess": 1.97,
       "rank": 11,
       "beat_market": true
     },
@@ -405,7 +789,7 @@
       "category": "平衡王",
       "group": "平衡型",
       "pick": true,
-      "excess": 0.25,
+      "excess": 1.95,
       "rank": 12,
       "beat_market": true
     },
@@ -439,7 +823,9 @@
       "category": "國內平衡",
       "group": "平衡型",
       "pick": true,
-      "beat_market": false
+      "excess": 0.93,
+      "rank": 20,
+      "beat_market": true
     },
     {
       "code": "ACKH305",
@@ -455,7 +841,9 @@
       "category": "高股息",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 0.6,
+      "rank": 22,
+      "beat_market": true
     },
     {
       "code": "ACKH261",
@@ -471,7 +859,9 @@
       "category": "高股息",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 0.56,
+      "rank": 23,
+      "beat_market": true
     },
     {
       "code": "ACKH29",
@@ -487,7 +877,9 @@
       "category": "高股息",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 0.53,
+      "rank": 24,
+      "beat_market": true
     },
     {
       "code": "ACKH2901",
@@ -503,7 +895,9 @@
       "category": "高股息",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 0.51,
+      "rank": 25,
+      "beat_market": true
     },
     {
       "code": "ACJS06",
@@ -535,7 +929,9 @@
       "category": "平衡王",
       "group": "平衡型",
       "pick": true,
-      "beat_market": false
+      "excess": 0.47,
+      "rank": 27,
+      "beat_market": true
     },
     {
       "code": "ACDF0701",
@@ -551,7 +947,7 @@
       "category": "科技類",
       "group": "國內股票",
       "pick": true,
-      "excess": 2.77,
+      "excess": 4.47,
       "rank": 6,
       "beat_market": true
     },
@@ -569,7 +965,7 @@
       "category": "科技類",
       "group": "國內股票",
       "pick": true,
-      "excess": 2.78,
+      "excess": 4.48,
       "rank": 5,
       "beat_market": true
     },
@@ -587,7 +983,9 @@
       "category": "主動式ETF",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 0.64,
+      "rank": 21,
+      "beat_market": true
     },
     {
       "code": "ACUI92",
@@ -859,7 +1257,7 @@
       "category": "主動式ETF",
       "group": "國內股票",
       "pick": true,
-      "excess": 1.76,
+      "excess": 3.46,
       "rank": 10,
       "beat_market": true
     },
@@ -989,7 +1387,7 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "excess": 1.88,
+      "excess": 3.58,
       "rank": 7,
       "beat_market": true
     },
@@ -1071,7 +1469,9 @@
       "category": "中小型",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 0.29,
+      "rank": 29,
+      "beat_market": true
     },
     {
       "code": "ACGC09",
@@ -1103,7 +1503,7 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "excess": 1.79,
+      "excess": 3.49,
       "rank": 9,
       "beat_market": true
     },
@@ -1121,7 +1521,7 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "excess": 1.8,
+      "excess": 3.5,
       "rank": 8,
       "beat_market": true
     },
@@ -1139,7 +1539,9 @@
       "category": "中小型",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 0.29,
+      "rank": 30,
+      "beat_market": true
     },
     {
       "code": "ACBR01",
@@ -1171,7 +1573,9 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 0.06,
+      "rank": 34,
+      "beat_market": true
     },
     {
       "code": "ACDF31",
@@ -1395,7 +1799,9 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 1.2,
+      "rank": 18,
+      "beat_market": true
     },
     {
       "code": "ACNC170",
@@ -1427,7 +1833,9 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 1.29,
+      "rank": 13,
+      "beat_market": true
     },
     {
       "code": "ACNC13",
@@ -1475,7 +1883,9 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 1.26,
+      "rank": 15,
+      "beat_market": true
     },
     {
       "code": "AC0025",
@@ -1491,7 +1901,9 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 1.23,
+      "rank": 16,
+      "beat_market": true
     },
     {
       "code": "AC0021",
@@ -1507,7 +1919,9 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 1.15,
+      "rank": 19,
+      "beat_market": true
     },
     {
       "code": "ACFH117",
@@ -1571,7 +1985,9 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 0.35,
+      "rank": 28,
+      "beat_market": true
     },
     {
       "code": "ACJF105",
@@ -1587,7 +2003,9 @@
       "category": "一般股票",
       "group": "國內股票",
       "pick": true,
-      "beat_market": false
+      "excess": 0.26,
+      "rank": 31,
+      "beat_market": true
     },
     {
       "code": "ACGC71",
